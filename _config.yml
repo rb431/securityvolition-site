@@ -1,6 +1,6 @@
 # Security Volition blog.
-# The root landing page, CNAME, 404, stylesheet, robots.txt, and sitemap
-# have no front matter, so Jekyll copies them unchanged.
+# The root landing page, CNAME, 404, stylesheet, robots.txt, and llms.txt
+# have no front matter, so Jekyll copies them unchanged. sitemap.xml has front matter, so Jekyll renders it and lists every post automatically.
 # Do not add a .nojekyll file; that disables this build on GitHub Pages.
 
 title: Security Volition Blog
